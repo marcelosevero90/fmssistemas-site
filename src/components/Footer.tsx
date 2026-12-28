@@ -11,7 +11,7 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Marca */}
           <div className="lg:col-span-4">
-            <div className="inline-block rounded-2xl bg-white px-4 py-2.5 shadow-sm">
+            <div className="inline-block rounded-2xl border-2 border-fms-blue bg-white px-4 py-2.5 shadow-sm">
               <Image
                 src="/images/logo-fms-horizontal.jpg"
                 alt="FMS Sistemas"

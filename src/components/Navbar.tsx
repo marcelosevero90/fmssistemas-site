@@ -128,7 +128,7 @@ export function Navbar() {
       >
         <a
           href="#topo"
-          className="flex items-center gap-2 rounded-lg py-1 focus-visible:outline-offset-4"
+          className="flex items-center gap-2 rounded-xl border-2 border-fms-blue bg-white px-2.5 py-1 shadow-xs transition-colors hover:border-fms-cyan focus-visible:outline-offset-4"
           aria-label="FMS Sistemas — Início"
         >
           <Image
@@ -138,7 +138,7 @@ export function Navbar() {
             height={428}
             priority
             fetchPriority="high"
-            className="h-10 w-auto sm:h-11 object-contain"
+            className="h-9 w-auto sm:h-10 object-contain"
           />
         </a>
 

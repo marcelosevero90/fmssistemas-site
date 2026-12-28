@@ -38,14 +38,16 @@ export function About() {
               className="pointer-events-none absolute -right-12 -bottom-12 h-44 w-44 rounded-full bg-fms-cyan/10"
               aria-hidden="true"
             />
-            <Image
-              src="/images/logo-fms-square.jpg"
-              alt="Logo oficial FMS Sistemas"
-              width={1024}
-              height={1024}
-              loading="lazy"
-              className="relative mx-auto aspect-square w-full max-w-[300px] rounded-2xl object-contain"
-            />
+            <div className="relative mx-auto max-w-[300px] overflow-hidden rounded-2xl border-2 border-fms-blue bg-white p-2 shadow-sm">
+              <Image
+                src="/images/logo-fms-square.jpg"
+                alt="Logo oficial FMS Sistemas"
+                width={1024}
+                height={1024}
+                loading="lazy"
+                className="aspect-square w-full rounded-xl object-contain"
+              />
+            </div>
             <div className="relative mt-6 grid grid-cols-2 gap-3 border-t border-fms-border pt-5 text-center">
               <div className="rounded-xl bg-fms-surface px-3 py-3">
                 <p className="font-display text-2xl font-extrabold text-fms-navy">
