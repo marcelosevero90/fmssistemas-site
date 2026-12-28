@@ -124,11 +124,11 @@ export function Navbar() {
     >
       <div
         ref={innerRef}
-        className="header-inner mx-auto flex h-22 sm:h-24 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8"
+        className="header-inner mx-auto flex h-24 sm:h-28 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8"
       >
         <a
           href="#topo"
-          className="flex items-center gap-2 rounded-xl border-2 border-fms-blue bg-white px-3.5 py-1.5 shadow-sm transition-colors hover:border-fms-cyan focus-visible:outline-offset-4"
+          className="flex items-center gap-2 rounded-xl border-2 border-fms-blue bg-white px-4 py-1.5 shadow-sm transition-colors hover:border-fms-cyan focus-visible:outline-offset-4"
           aria-label="FMS Sistemas — Início"
         >
           <Image
@@ -138,7 +138,7 @@ export function Navbar() {
             height={428}
             priority
             fetchPriority="high"
-            className="h-13 w-auto sm:h-15 object-contain"
+            className="h-16 w-auto sm:h-20 object-contain"
           />
         </a>
 

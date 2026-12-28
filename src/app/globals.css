@@ -94,7 +94,7 @@ body {
 .site-header:not(.is-wide) .site-menu {
   position: fixed;
   inset: auto;
-  inset-block-start: 6rem;
+  inset-block-start: 6.5rem;
   inset-block-start: anchor(--menu-button bottom);
   inset-inline-end: 1rem;
   inline-size: min(85dvw, 22rem);
