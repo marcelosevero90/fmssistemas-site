@@ -281,9 +281,9 @@ export function ContactSection() {
                 </legend>
                 <div className="mt-2 grid grid-cols-1 gap-2.5 sm:grid-cols-3">
                   {[
-                    { id: "wa-1" as const, label: "WhatsApp", sub: "(49) 9 8859-5456" },
-                    { id: "wa-2" as const, label: "WhatsApp", sub: "(49) 9 9838-8190" },
-                    { id: "email" as const, label: "E-mail", sub: "contato@fmssistemas..." },
+                    { id: "wa-1" as const, label: "WhatsApp 1", sub: "(49) 9 8859-5456" },
+                    { id: "wa-2" as const, label: "WhatsApp 2", sub: "(49) 9 9838-8190" },
+                    { id: "email" as const, label: "E-mail", sub: "Abrir cliente de e-mail" },
                   ].map((opt) => {
                     const active = channel === opt.id;
                     return (

@@ -112,7 +112,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center">
+        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 pb-16 text-xs text-slate-400 sm:flex-row sm:items-center sm:pb-8 sm:pe-36">
           <p>© {year} FMS Sistemas. Todos os direitos reservados.</p>
           <p>TOTVS Datasul • Inteligência Artificial • Engenharia de Software</p>
         </div>

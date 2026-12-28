@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Menu, MessageCircle } from "lucide-react";
 import { COMPANY, buildWhatsAppUrl } from "@/lib/company";
@@ -9,6 +9,7 @@ export function Navbar() {
   const headerRef = useRef<HTMLElement>(null);
   const innerRef = useRef<HTMLDivElement>(null);
   const menuRef = useRef<HTMLUListElement>(null);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     if (
@@ -83,9 +84,16 @@ export function Navbar() {
       document.fonts.ready.then(() => syncLayout(true)).catch(() => {});
     }
 
+    const onToggle = (e: Event) => {
+      const toggleEvent = e as ToggleEvent;
+      setMenuOpen(toggleEvent.newState === "open");
+    };
+    menu.addEventListener("toggle", onToggle);
+
     return () => {
       cancelAnimationFrame(rafId);
       observer.disconnect();
+      menu.removeEventListener("toggle", onToggle);
     };
   }, []);
 
@@ -138,6 +146,7 @@ export function Navbar() {
           <button
             className="menu-button inline-flex items-center gap-2 rounded-xl border border-fms-border bg-white px-3.5 py-2 text-sm font-semibold text-fms-navy shadow-sm transition-colors hover:bg-fms-surface"
             type="button"
+            aria-expanded={menuOpen}
             aria-controls="site-menu"
             {...({
               popovertarget: "site-menu",

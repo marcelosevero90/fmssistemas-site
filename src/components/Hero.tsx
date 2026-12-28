@@ -161,7 +161,7 @@ export function Hero() {
                         </p>
                       </div>
                     </div>
-                    <span className="rounded-md bg-white/10 px-2 py-0.5 text-[11px] font-semibold text-sky-200">
+                    <span className="shrink-0 whitespace-nowrap rounded-md bg-white/10 px-2.5 py-0.5 text-[11px] font-semibold text-sky-200">
                       17+ anos
                     </span>
                   </div>
@@ -195,7 +195,7 @@ export function Hero() {
                     </p>
                     <ShieldCheck className="h-4 w-4 text-fms-cyan-bright" aria-hidden="true" />
                   </div>
-                  <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                  <div className="grid grid-cols-1 gap-2.5">
                     {COMPANY.products.map((product) => (
                       <a
                         key={product.id}
@@ -212,11 +212,11 @@ export function Hero() {
                                 aria-hidden="true"
                               />
                             )}
-                            <p className="truncate text-sm font-bold text-white">
+                            <p className="text-sm font-bold text-white">
                               {product.name}
                             </p>
                           </div>
-                          <p className="truncate font-mono text-[10px] text-sky-200/80">
+                          <p className="font-mono text-[11px] text-sky-200/85">
                             {product.hostname}
                           </p>
                         </div>

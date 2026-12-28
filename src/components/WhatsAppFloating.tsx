@@ -1,12 +1,28 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import { MessageCircle } from "lucide-react";
 import { COMPANY, buildWhatsAppUrl } from "@/lib/company";
 
 export function WhatsAppFloating() {
+  const popoverRef = useRef<HTMLDivElement>(null);
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    const el = popoverRef.current;
+    if (!el) return;
+    const onToggle = (e: Event) => {
+      const toggleEvent = e as ToggleEvent;
+      setOpen(toggleEvent.newState === "open");
+    };
+    el.addEventListener("toggle", onToggle);
+    return () => el.removeEventListener("toggle", onToggle);
+  }, []);
+
   return (
     <div className="fixed right-5 bottom-5 z-50">
       <div
+        ref={popoverRef}
         id="wa-floating-menu"
         className="wa-floating-popover"
         {...({ popover: "auto" } as React.HTMLAttributes<HTMLDivElement>)}
@@ -42,6 +58,7 @@ export function WhatsAppFloating() {
       <button
         type="button"
         aria-label="Abrir opções de WhatsApp da FMS Sistemas"
+        aria-expanded={open}
         aria-controls="wa-floating-menu"
         className="wa-floating-trigger inline-flex h-14 items-center gap-2.5 rounded-full bg-emerald-600 px-5 text-sm font-semibold text-white shadow-xl shadow-emerald-900/25 transition-colors hover:bg-emerald-700"
         {...({
