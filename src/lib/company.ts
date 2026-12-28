@@ -19,6 +19,16 @@ export interface ProductInfo {
   accent: "cyan" | "blue";
 }
 
+export interface ClientInfo {
+  id: string;
+  name: string;
+  segment: string;
+  logo: string;
+  logoBg: "light" | "navy" | "henn";
+  url?: string;
+  detail?: string;
+}
+
 export const COMPANY = {
   name: "FMS Sistemas",
   tagline: "Especialista em TOTVS Datasul e Inteligência Artificial",
@@ -28,17 +38,10 @@ export const COMPANY = {
   whatsapps: [
     {
       id: "wa-1",
-      label: "WhatsApp 1",
-      display: "(49) 9 8859-5456",
-      phone: "5549988595456",
-      note: "Atendimento comercial e projetos",
-    },
-    {
-      id: "wa-2",
-      label: "WhatsApp 2",
+      label: "WhatsApp",
       display: "(49) 9 9838-8190",
       phone: "5549998388190",
-      note: "Suporte técnico e consultoria",
+      note: "Atendimento comercial, projetos e consultoria",
     },
   ] satisfies WhatsAppContact[],
   products: [
@@ -79,9 +82,52 @@ export const COMPANY = {
       accent: "blue",
     },
   ] satisfies ProductInfo[],
+  clients: [
+    {
+      id: "moveis-henn",
+      name: "Móveis Henn",
+      segment: "Indústria Moveleira",
+      logo: "/images/clients/moveis-henn.png",
+      logoBg: "henn",
+      url: "https://www.henn.com.br/",
+    },
+    {
+      id: "caldo-bom",
+      name: "Caldo Bom Alimentos",
+      segment: "Indústria Alimentícia",
+      logo: "/images/clients/caldo-bom.svg",
+      logoBg: "navy",
+      url: "https://caldobom.com.br/",
+    },
+    {
+      id: "tres-irmas",
+      name: "Três Irmãs Desentupidora",
+      segment: "Serviços e Saneamento",
+      logo: "/images/clients/tres-irmas.jpeg",
+      logoBg: "light",
+      url: "https://tresirmasdesentupidora.com.br/",
+    },
+    {
+      id: "francieli-moda",
+      name: "Francieli Moda e Vestuário",
+      segment: "Confecção e Vestuário",
+      logo: "/images/clients/francieli-moda.svg",
+      logoBg: "light",
+      detail: "CNPJ 40.402.429/0001-20",
+    },
+    {
+      id: "moveis-sao-domingos",
+      name: "Móveis São Domingos Ltda",
+      segment: "Indústria Moveleira",
+      logo: "/images/clients/moveis-sao-domingos.svg",
+      logoBg: "light",
+      detail: "CNPJ 79.249.504/0001-08",
+    },
+  ] satisfies ClientInfo[],
   navLinks: [
     { href: "#especialidades", label: "Especialidades" },
     { href: "#produtos", label: "Produtos" },
+    { href: "#clientes", label: "Clientes" },
     { href: "#sobre", label: "Sobre" },
     { href: "#contato", label: "Contato" },
   ],

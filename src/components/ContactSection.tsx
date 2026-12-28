@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import { COMPANY, buildWhatsAppUrl } from "@/lib/company";
 
-type DeliveryChannel = "wa-1" | "wa-2" | "email";
+type DeliveryChannel = "wa-1" | "email";
 
 export function ContactSection() {
   const [copied, setCopied] = useState(false);
@@ -70,7 +70,7 @@ export function ContactSection() {
   return (
     <section
       id="contato"
-      className="border-t border-fms-border/80 bg-fms-surface py-18 sm:py-24"
+      className="border-t border-fms-border/80 bg-white py-18 sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
@@ -279,10 +279,9 @@ export function ContactSection() {
                 <legend className="text-sm font-semibold text-fms-navy">
                   Canal preferido para envio
                 </legend>
-                <div className="mt-2 grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+                <div className="mt-2 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                   {[
-                    { id: "wa-1" as const, label: "WhatsApp 1", sub: "(49) 9 8859-5456" },
-                    { id: "wa-2" as const, label: "WhatsApp 2", sub: "(49) 9 9838-8190" },
+                    { id: "wa-1" as const, label: "WhatsApp", sub: "(49) 9 9838-8190" },
                     { id: "email" as const, label: "E-mail", sub: "Abrir cliente de e-mail" },
                   ].map((opt) => {
                     const active = channel === opt.id;

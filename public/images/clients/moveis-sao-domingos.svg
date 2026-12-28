@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" role="img" aria-label="Móveis São Domingos">
+  <defs>
+    <linearGradient id="msdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1F3A" />
+      <stop offset="100%" stop-color="#16A3C7" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="18" width="64" height="64" rx="16" fill="url(#msdGrad)" />
+  <!-- Ícone geométrico de mobiliário / marcenaria -->
+  <path d="M26 55 V43 C26 40 28.5 38 31.5 38 H56.5 C59.5 38 62 40 62 43 V55" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="23" y="51" width="42" height="11" rx="3" fill="#FFFFFF" />
+  <line x1="29" y1="62" x2="29" y2="69" stroke="#22C3E6" stroke-width="3.2" stroke-linecap="round" />
+  <line x1="59" y1="62" x2="59" y2="69" stroke="#22C3E6" stroke-width="3.2" stroke-linecap="round" />
+  <line x1="44" y1="38" x2="44" y2="51" stroke="#0B1F3A" stroke-width="1.8" stroke-opacity="0.25" />
+  <text x="92" y="45" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#0B1F3A" letter-spacing="1.6">MÓVEIS</text>
+  <text x="92" y="65" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#0E6BA8" letter-spacing="1">SÃO DOMINGOS</text>
+  <line x1="92" y1="73" x2="256" y2="73" stroke="#DCEAF2" stroke-width="2" />
+  <line x1="92" y1="73" x2="148" y2="73" stroke="#16A3C7" stroke-width="2" />
+</svg>

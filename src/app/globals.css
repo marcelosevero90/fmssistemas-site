@@ -94,7 +94,7 @@ body {
 .site-header:not(.is-wide) .site-menu {
   position: fixed;
   inset: auto;
-  inset-block-start: 4.75rem;
+  inset-block-start: 6rem;
   inset-block-start: anchor(--menu-button bottom);
   inset-inline-end: 1rem;
   inline-size: min(85dvw, 22rem);
@@ -149,39 +149,9 @@ body {
   display: none;
 }
 
-/* Popover flutuante de WhatsApp */
-.wa-floating-trigger {
-  anchor-name: --wa-button;
-}
-
-.wa-floating-popover {
-  position: fixed;
-  inset: auto;
-  inset-block-end: 5.25rem;
-  inset-inline-end: 1.25rem;
-  inline-size: min(90dvw, 21rem);
-  max-inline-size: calc(100dvw - 2rem);
-  max-block-size: calc(100dvh - 7rem);
-  margin: 0;
-  padding: 0;
-  border: 1px solid var(--fms-border);
-  border-radius: 1rem;
-  background-color: #ffffff;
-  color: var(--fms-navy);
-  box-shadow:
-    0 24px 48px -12px rgba(11, 31, 58, 0.24),
-    0 6px 16px -6px rgba(11, 31, 58, 0.12);
-  overflow: auto;
-}
-
-.wa-floating-popover:is(:popover-open, .\:popover-open) {
-  display: block;
-}
-
 /* Transições nativas de entrada/saída (respeitando reduced-motion) */
 @media (prefers-reduced-motion: no-preference) {
-  .site-header:not(.is-wide) .site-menu,
-  .wa-floating-popover {
+  .site-header:not(.is-wide) .site-menu {
     opacity: 0;
     translate: 0 0.5rem;
     transition:
@@ -192,15 +162,13 @@ body {
     transition-behavior: allow-discrete;
   }
 
-  .site-header:not(.is-wide) .site-menu:is(:popover-open, .\:popover-open),
-  .wa-floating-popover:is(:popover-open, .\:popover-open) {
+  .site-header:not(.is-wide) .site-menu:is(:popover-open, .\:popover-open) {
     opacity: 1;
     translate: 0 0;
   }
 
   @starting-style {
-    .site-header:not(.is-wide) .site-menu:is(:popover-open, .\:popover-open),
-    .wa-floating-popover:is(:popover-open, .\:popover-open) {
+    .site-header:not(.is-wide) .site-menu:is(:popover-open, .\:popover-open) {
       opacity: 0;
       translate: 0 0.5rem;
     }
@@ -250,8 +218,7 @@ body {
 }
 
 @media (forced-colors: active) {
-  .site-header:not(.is-wide) .site-menu,
-  .wa-floating-popover {
+  .site-header:not(.is-wide) .site-menu {
     border: 1px solid CanvasText;
   }
 }

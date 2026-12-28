@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" role="img" aria-label="Francieli Moda e Vestuário">
+  <defs>
+    <linearGradient id="fmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1F3A" />
+      <stop offset="100%" stop-color="#0E6BA8" />
+    </linearGradient>
+  </defs>
+  <rect x="14" y="18" width="64" height="64" rx="16" fill="url(#fmGrad)" />
+  <rect x="20" y="24" width="52" height="52" rx="12" fill="none" stroke="#22C3E6" stroke-width="1.5" stroke-opacity="0.7" />
+  <text x="46" y="59" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#FFFFFF" letter-spacing="1">FM</text>
+  <text x="96" y="50" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#0B1F3A" letter-spacing="2.2">FRANCIELI</text>
+  <line x1="96" y1="59" x2="254" y2="59" stroke="#16A3C7" stroke-width="1.5" stroke-linecap="round" />
+  <text x="96" y="75" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#0E6BA8" letter-spacing="2.6">MODA &amp; VESTUÁRIO</text>
+</svg>

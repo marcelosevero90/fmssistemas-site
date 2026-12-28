@@ -30,7 +30,7 @@ const pillars = [
 
 export function About() {
   return (
-    <section id="sobre" className="bg-white py-18 sm:py-24">
+    <section id="sobre" className="border-t border-fms-border/80 bg-fms-surface py-18 sm:py-24">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-8">
         <div className="lg:col-span-5">
           <div className="relative overflow-hidden rounded-3xl border border-fms-border bg-white p-8 shadow-lg shadow-fms-navy/6">
@@ -38,7 +38,7 @@ export function About() {
               className="pointer-events-none absolute -right-12 -bottom-12 h-44 w-44 rounded-full bg-fms-cyan/10"
               aria-hidden="true"
             />
-            <div className="relative mx-auto max-w-[300px] overflow-hidden rounded-2xl border-2 border-fms-blue bg-white p-2 shadow-sm">
+            <div className="relative mx-auto max-w-[360px] overflow-hidden rounded-2xl border-2 border-fms-blue bg-white p-2.5 shadow-md">
               <Image
                 src="/images/logo-fms-square.jpg"
                 alt="Logo oficial FMS Sistemas"
