@@ -11,12 +11,13 @@ export interface ProductInfo {
   name: string;
   badge: string;
   url: string;
+  external: boolean;
   hostname: string;
   subtitle: string;
   description: string;
   highlights: string[];
   ctaLabel: string;
-  accent: "cyan" | "blue";
+  accent: "cyan" | "blue" | "navy";
 }
 
 export interface ClientInfo {
@@ -50,6 +51,7 @@ export const COMPANY = {
       name: "Selo NFS",
       badge: "Fiscal & Gestão • SaaS",
       url: "https://selonfs.fmssistemas.com.br",
+      external: true,
       hostname: "selonfs.fmssistemas.com.br",
       subtitle: "Emissão simples de NFS-e pelo celular e computador",
       description:
@@ -68,6 +70,7 @@ export const COMPANY = {
       name: "OrqBots",
       badge: "Inteligência Artificial • Operações 24/7",
       url: "https://orqbots.com.br",
+      external: true,
       hostname: "orqbots.com.br",
       subtitle: "Bots autônomos para ERP, servidores e operações",
       description:
@@ -80,6 +83,25 @@ export const COMPANY = {
       ],
       ctaLabel: "Acessar OrqBots",
       accent: "blue",
+    },
+    {
+      id: "colectorquali",
+      name: "ColectorQuali",
+      badge: "App Mobile • TOTVS Datasul",
+      url: "/produtos/colectorquali",
+      external: false,
+      hostname: "Android APK / PWA • PASOE",
+      subtitle: "Coletor industrial offline-first integrado aos módulos do TOTVS Datasul",
+      description:
+        "Aplicativo móvel integrado nativamente às Business Objects do TOTVS Datasul 12 via PASOE. Execute inventário físico (CE0701/CE0712), transferências, requisições e reportes de produção em coletores Android ou smartphones — mesmo sem Wi-Fi.",
+      highlights: [
+        "Operação 100% offline-first com fila automática de sincronização",
+        "Inventário físico completo: 1ª, 2ª e 3ª contagem + ficha avulsa em campo",
+        "Integração nativa às BOs Datasul: CE0701/CE0712, CE0206, CD1409 e SFC/PCP",
+        "Compatível com coletores Zebra, Honeywell, Datalogic e smartphones Android",
+      ],
+      ctaLabel: "Ver telas e recursos",
+      accent: "navy",
     },
   ] satisfies ProductInfo[],
   clients: [
@@ -98,6 +120,14 @@ export const COMPANY = {
       logo: "/images/clients/caldo-bom.svg",
       logoBg: "navy",
       url: "https://caldobom.com.br/",
+    },
+    {
+      id: "alcast-do-brasil",
+      name: "Alcast do Brasil",
+      segment: "Indústria de Alumínio",
+      logo: "/images/clients/alcast-do-brasil.png",
+      logoBg: "light",
+      url: "https://alcast.com.br/",
     },
     {
       id: "tres-irmas",
@@ -125,17 +155,18 @@ export const COMPANY = {
     },
   ] satisfies ClientInfo[],
   navLinks: [
-    { href: "#especialidades", label: "Especialidades" },
-    { href: "#produtos", label: "Produtos" },
-    { href: "#clientes", label: "Clientes" },
-    { href: "#sobre", label: "Sobre" },
-    { href: "#contato", label: "Contato" },
+    { href: "/#especialidades", label: "Especialidades" },
+    { href: "/#produtos", label: "Produtos" },
+    { href: "/#clientes", label: "Clientes" },
+    { href: "/#sobre", label: "Sobre" },
+    { href: "/#contato", label: "Contato" },
   ],
   subjects: [
     "TOTVS Datasul",
     "Inteligência Artificial",
     "Selo NFS",
     "OrqBots",
+    "ColectorQuali",
     "Desenvolvimento Sob Medida",
   ],
 } as const;

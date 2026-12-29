@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { ArrowUpRight, Mail, MessageCircle } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, ArrowUpRight, Mail, MessageCircle } from "lucide-react";
 import { COMPANY, buildWhatsAppUrl } from "@/lib/company";
 
 export function Footer() {
@@ -35,12 +36,12 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm">
               {COMPANY.navLinks.map((link) => (
                 <li key={link.href}>
-                  <a
+                  <Link
                     href={link.href}
                     className="transition-colors hover:text-white"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -54,18 +55,31 @@ export function Footer() {
             <ul className="mt-4 space-y-3 text-sm">
               {COMPANY.products.map((product) => (
                 <li key={product.id}>
-                  <a
-                    href={product.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group inline-flex items-center gap-1.5 text-slate-200 transition-colors hover:text-white"
-                  >
-                    <span className="font-semibold">{product.name}</span>
-                    <ArrowUpRight
-                      className="h-3.5 w-3.5 text-fms-cyan-bright transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                      aria-hidden="true"
-                    />
-                  </a>
+                  {product.external ? (
+                    <a
+                      href={product.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group inline-flex items-center gap-1.5 text-slate-200 transition-colors hover:text-white"
+                    >
+                      <span className="font-semibold">{product.name}</span>
+                      <ArrowUpRight
+                        className="h-3.5 w-3.5 text-fms-cyan-bright transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                        aria-hidden="true"
+                      />
+                    </a>
+                  ) : (
+                    <Link
+                      href={product.url}
+                      className="group inline-flex items-center gap-1.5 text-slate-200 transition-colors hover:text-white"
+                    >
+                      <span className="font-semibold">{product.name}</span>
+                      <ArrowRight
+                        className="h-3.5 w-3.5 text-fms-cyan-bright transition-transform group-hover:translate-x-0.5"
+                        aria-hidden="true"
+                      />
+                    </Link>
+                  )}
                   <p className="font-mono text-xs text-slate-400">
                     {product.hostname}
                   </p>

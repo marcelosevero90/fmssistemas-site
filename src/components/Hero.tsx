@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -6,6 +7,7 @@ import {
   Database,
   Layers,
   ShieldCheck,
+  Smartphone,
   Sparkles,
 } from "lucide-react";
 import { COMPANY } from "@/lib/company";
@@ -95,10 +97,10 @@ export function Hero() {
                 Produtos Próprios
               </dt>
               <dd className="mt-1 font-display text-2xl font-extrabold text-fms-cyan">
-                2 em produção
+                3 produtos
               </dd>
               <p className="mt-0.5 text-xs text-slate-600">
-                Selo NFS &amp; OrqBots
+                Selo NFS, OrqBots e ColectorQuali
               </p>
             </div>
           </dl>
@@ -196,36 +198,64 @@ export function Hero() {
                     <ShieldCheck className="h-4 w-4 text-fms-cyan-bright" aria-hidden="true" />
                   </div>
                   <div className="grid grid-cols-1 gap-2.5">
-                    {COMPANY.products.map((product) => (
-                      <a
-                        key={product.id}
-                        href={product.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="group flex items-center justify-between gap-2 rounded-xl border border-white/12 bg-fms-navy-dark/70 px-3.5 py-3 transition-colors hover:border-fms-cyan-bright/60 hover:bg-fms-blue/30"
-                      >
-                        <div className="min-w-0">
-                          <div className="flex items-center gap-1.5">
-                            {product.id === "orqbots" && (
-                              <Bot
-                                className="h-3.5 w-3.5 shrink-0 text-fms-cyan-bright"
-                                aria-hidden="true"
-                              />
-                            )}
-                            <p className="text-sm font-bold text-white">
-                              {product.name}
+                    {COMPANY.products.map((product) => {
+                      const content = (
+                        <>
+                          <div className="min-w-0">
+                            <div className="flex items-center gap-1.5">
+                              {product.id === "orqbots" && (
+                                <Bot
+                                  className="h-3.5 w-3.5 shrink-0 text-fms-cyan-bright"
+                                  aria-hidden="true"
+                                />
+                              )}
+                              {product.id === "colectorquali" && (
+                                <Smartphone
+                                  className="h-3.5 w-3.5 shrink-0 text-fms-cyan-bright"
+                                  aria-hidden="true"
+                                />
+                              )}
+                              <p className="text-sm font-bold text-white">
+                                {product.name}
+                              </p>
+                            </div>
+                            <p className="font-mono text-[11px] text-sky-200/85">
+                              {product.hostname}
                             </p>
                           </div>
-                          <p className="font-mono text-[11px] text-sky-200/85">
-                            {product.hostname}
-                          </p>
-                        </div>
-                        <ArrowUpRight
-                          className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-fms-cyan-bright"
-                          aria-hidden="true"
-                        />
-                      </a>
-                    ))}
+                          {product.external ? (
+                            <ArrowUpRight
+                              className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-fms-cyan-bright"
+                              aria-hidden="true"
+                            />
+                          ) : (
+                            <ArrowRight
+                              className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:text-fms-cyan-bright"
+                              aria-hidden="true"
+                            />
+                          )}
+                        </>
+                      );
+
+                      const cardClass =
+                        "group flex items-center justify-between gap-2 rounded-xl border border-white/12 bg-fms-navy-dark/70 px-3.5 py-3 transition-colors hover:border-fms-cyan-bright/60 hover:bg-fms-blue/30";
+
+                      return product.external ? (
+                        <a
+                          key={product.id}
+                          href={product.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={cardClass}
+                        >
+                          {content}
+                        </a>
+                      ) : (
+                        <Link key={product.id} href={product.url} className={cardClass}>
+                          {content}
+                        </Link>
+                      );
+                    })}
                   </div>
                 </div>
               </div>

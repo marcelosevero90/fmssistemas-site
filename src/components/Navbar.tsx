@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Menu, MessageCircle } from "lucide-react";
 import { COMPANY, buildWhatsAppUrl } from "@/lib/company";
 
@@ -126,8 +127,8 @@ export function Navbar() {
         ref={innerRef}
         className="header-inner mx-auto flex h-24 sm:h-28 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8"
       >
-        <a
-          href="#topo"
+        <Link
+          href="/"
           className="flex items-center gap-2 rounded-xl border-2 border-fms-blue bg-white px-4 py-1.5 shadow-sm transition-colors hover:border-fms-cyan focus-visible:outline-offset-4"
           aria-label="FMS Sistemas — Início"
         >
@@ -140,7 +141,7 @@ export function Navbar() {
             fetchPriority="high"
             className="h-16 w-auto sm:h-20 object-contain"
           />
-        </a>
+        </Link>
 
         <nav className="site-nav flex items-center" aria-label="Navegação principal">
           <button
@@ -165,13 +166,13 @@ export function Navbar() {
           >
             {COMPANY.navLinks.map((link) => (
               <li key={link.href}>
-                <a
+                <Link
                   href={link.href}
                   onClick={handleNavLinkClick}
                   className="block rounded-lg px-3.5 py-2.5 text-sm font-medium text-fms-navy/85 transition-colors hover:bg-fms-surface hover:text-fms-blue md:py-2"
                 >
                   {link.label}
-                </a>
+                </Link>
               </li>
             ))}
             <li className="pt-2 md:pt-0 md:ps-2">

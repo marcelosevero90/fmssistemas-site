@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     template: "%s | FMS Sistemas",
   },
   description:
-    "Empresa de software com mais de 17 anos de experiência em TOTVS Datasul e especialista em Inteligência Artificial. Conheça nossos serviços e produtos: Selo NFS e OrqBots.",
+    "Empresa de software com mais de 17 anos de experiência em TOTVS Datasul e especialista em Inteligência Artificial. Conheça nossos serviços e produtos: Selo NFS, OrqBots e ColectorQuali.",
   keywords: [
     "FMS Sistemas",
     "TOTVS Datasul",
@@ -48,6 +48,8 @@ export const metadata: Metadata = {
     "Automação ERP",
     "Selo NFS",
     "OrqBots",
+    "ColectorQuali",
+    "Coletor de Dados Datasul",
     "Desenvolvimento de software",
   ],
   authors: [{ name: "FMS Sistemas", url: COMPANY.domain }],
@@ -58,7 +60,7 @@ export const metadata: Metadata = {
     siteName: COMPANY.name,
     title: "FMS Sistemas — Especialista em TOTVS Datasul e Inteligência Artificial",
     description:
-      "Mais de 17 anos de experiência em TOTVS Datasul e soluções em Inteligência Artificial. Conheça nossos produtos Selo NFS e OrqBots.",
+      "Mais de 17 anos de experiência em TOTVS Datasul e soluções em Inteligência Artificial. Conheça nossos produtos Selo NFS, OrqBots e ColectorQuali.",
     images: [
       {
         url: "/images/logo-fms-square.jpg",
@@ -72,7 +74,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "FMS Sistemas — Especialista em TOTVS Datasul e Inteligência Artificial",
     description:
-      "Mais de 17 anos de experiência em TOTVS Datasul e especialista em Inteligência Artificial. Produtos: Selo NFS e OrqBots.",
+      "Mais de 17 anos de experiência em TOTVS Datasul e especialista em Inteligência Artificial. Produtos: Selo NFS, OrqBots e ColectorQuali.",
     images: ["/images/logo-fms-square.jpg"],
   },
   robots: {
@@ -100,7 +102,7 @@ const jsonLd = {
   owns: COMPANY.products.map((p) => ({
     "@type": "SoftwareApplication",
     name: p.name,
-    url: p.url,
+    url: p.url.startsWith("/") ? `${COMPANY.domain}${p.url}` : p.url,
     description: p.subtitle,
     applicationCategory: "BusinessApplication",
   })),

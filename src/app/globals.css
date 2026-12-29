@@ -222,3 +222,19 @@ body {
     border: 1px solid CanvasText;
   }
 }
+
+/* Lightbox nativo <dialog> (Modern Web Guidance - light-dismiss-a-dialog) */
+dialog.fms-lightbox {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  max-inline-size: min(94dvw, 38rem);
+  max-block-size: 94dvh;
+  margin: auto;
+  overflow: visible;
+}
+
+dialog.fms-lightbox::backdrop {
+  background-color: rgba(7, 21, 41, 0.78);
+  backdrop-filter: blur(4px);
+}
