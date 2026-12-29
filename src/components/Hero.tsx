@@ -5,10 +5,12 @@ import {
   Bot,
   Cpu,
   Database,
+  FileText,
   Layers,
   ShieldCheck,
   Smartphone,
   Sparkles,
+  UtensilsCrossed,
 } from "lucide-react";
 import { COMPANY } from "@/lib/company";
 
@@ -97,10 +99,10 @@ export function Hero() {
                 Produtos Próprios
               </dt>
               <dd className="mt-1 font-display text-2xl font-extrabold text-fms-cyan">
-                3 produtos
+                4 produtos
               </dd>
               <p className="mt-0.5 text-xs text-slate-600">
-                Selo NFS, OrqBots e ColectorQuali
+                Selo NFS, OrqBots, ColectorQuali e Hiper Fome
               </p>
             </div>
           </dl>
@@ -197,12 +199,18 @@ export function Hero() {
                     </p>
                     <ShieldCheck className="h-4 w-4 text-fms-cyan-bright" aria-hidden="true" />
                   </div>
-                  <div className="grid grid-cols-1 gap-2.5">
+                  <div className="grid grid-cols-1 gap-2">
                     {COMPANY.products.map((product) => {
                       const content = (
                         <>
                           <div className="min-w-0">
                             <div className="flex items-center gap-1.5">
+                              {product.id === "selonfs" && (
+                                <FileText
+                                  className="h-3.5 w-3.5 shrink-0 text-fms-cyan-bright"
+                                  aria-hidden="true"
+                                />
+                              )}
                               {product.id === "orqbots" && (
                                 <Bot
                                   className="h-3.5 w-3.5 shrink-0 text-fms-cyan-bright"
@@ -211,6 +219,12 @@ export function Hero() {
                               )}
                               {product.id === "colectorquali" && (
                                 <Smartphone
+                                  className="h-3.5 w-3.5 shrink-0 text-fms-cyan-bright"
+                                  aria-hidden="true"
+                                />
+                              )}
+                              {product.id === "hiperfome" && (
+                                <UtensilsCrossed
                                   className="h-3.5 w-3.5 shrink-0 text-fms-cyan-bright"
                                   aria-hidden="true"
                                 />
@@ -238,7 +252,7 @@ export function Hero() {
                       );
 
                       const cardClass =
-                        "group flex items-center justify-between gap-2 rounded-xl border border-white/12 bg-fms-navy-dark/70 px-3.5 py-3 transition-colors hover:border-fms-cyan-bright/60 hover:bg-fms-blue/30";
+                        "group flex items-center justify-between gap-2 rounded-xl border border-white/12 bg-fms-navy-dark/70 px-3.5 py-2.5 transition-colors hover:border-fms-cyan-bright/60 hover:bg-fms-blue/30";
 
                       return product.external ? (
                         <a

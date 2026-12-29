@@ -103,6 +103,25 @@ export const COMPANY = {
       ctaLabel: "Ver telas e recursos",
       accent: "navy",
     },
+    {
+      id: "hiperfome",
+      name: "Hiper Fome",
+      badge: "Delivery & Food • SaaS",
+      url: "https://hiperfome.fmssistemas.com.br",
+      external: true,
+      hostname: "hiperfome.fmssistemas.com.br",
+      subtitle: "Plataforma de delivery online sem comissão por pedido",
+      description:
+        "Plataforma de pedidos online pelo celular ou computador que permite a restaurantes e lanchonetes terem seu próprio app de delivery com link exclusivo para WhatsApp e Instagram, acompanhamento em tempo real e zero comissão sobre vendas.",
+      highlights: [
+        "App próprio de delivery com link exclusivo para WhatsApp e Instagram",
+        "Zero comissão por pedido — mensalidade fixa para restaurantes e lanchonetes",
+        "Cardápio digital completo com acompanhamento de pedidos em tempo real",
+        "Presença gratuita na vitrine de restaurantes do Hiper Fome",
+      ],
+      ctaLabel: "Acessar Hiper Fome",
+      accent: "cyan",
+    },
   ] satisfies ProductInfo[],
   clients: [
     {
@@ -167,6 +186,7 @@ export const COMPANY = {
     "Selo NFS",
     "OrqBots",
     "ColectorQuali",
+    "Hiper Fome",
     "Desenvolvimento Sob Medida",
   ],
 } as const;

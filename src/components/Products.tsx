@@ -7,6 +7,7 @@ import {
   FileText,
   Globe,
   Smartphone,
+  UtensilsCrossed,
 } from "lucide-react";
 import { COMPANY } from "@/lib/company";
 
@@ -32,7 +33,7 @@ export function Products() {
           </p>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-2">
           {COMPANY.products.map((product) => {
             const isCyan = product.accent === "cyan";
             const isNavy = product.accent === "navy";
@@ -41,7 +42,9 @@ export function Products() {
                 ? FileText
                 : product.id === "colectorquali"
                   ? Smartphone
-                  : Bot;
+                  : product.id === "hiperfome"
+                    ? UtensilsCrossed
+                    : Bot;
 
             const iconWrapClass = isCyan
               ? "bg-fms-cyan/12 text-fms-cyan ring-1 ring-fms-cyan/25"
