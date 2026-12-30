@@ -7,6 +7,7 @@ import {
   FileText,
   Globe,
   Smartphone,
+  Stethoscope,
   UtensilsCrossed,
 } from "lucide-react";
 import { COMPANY } from "@/lib/company";
@@ -33,7 +34,7 @@ export function Products() {
           </p>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <div className="mt-12 flex flex-wrap justify-center gap-6">
           {COMPANY.products.map((product) => {
             const isCyan = product.accent === "cyan";
             const isNavy = product.accent === "navy";
@@ -44,7 +45,9 @@ export function Products() {
                   ? Smartphone
                   : product.id === "hiperfome"
                     ? UtensilsCrossed
-                    : Bot;
+                    : product.id === "clinicavende"
+                      ? Stethoscope
+                      : Bot;
 
             const iconWrapClass = isCyan
               ? "bg-fms-cyan/12 text-fms-cyan ring-1 ring-fms-cyan/25"
@@ -71,7 +74,7 @@ export function Products() {
             return (
               <article
                 key={product.id}
-                className="@container group flex flex-col justify-between rounded-3xl border border-fms-border bg-white p-6 shadow-sm transition-all hover:-translate-y-0.5 hover:border-fms-cyan/50 hover:shadow-xl hover:shadow-fms-navy/8 sm:p-7"
+                className="@container group flex w-full flex-col justify-between rounded-3xl border border-fms-border bg-white p-6 shadow-sm transition-all hover:-translate-y-0.5 hover:border-fms-cyan/50 hover:shadow-xl hover:shadow-fms-navy/8 sm:p-7 md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]"
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-3">

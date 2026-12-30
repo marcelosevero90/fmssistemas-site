@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     template: "%s | FMS Sistemas",
   },
   description:
-    "Empresa de software com mais de 17 anos de experiência em TOTVS Datasul e especialista em Inteligência Artificial. Conheça nossos serviços e produtos: Selo NFS, OrqBots, ColectorQuali e Hiper Fome.",
+    "Empresa de software com mais de 17 anos de experiência em TOTVS Datasul e especialista em Inteligência Artificial. Conheça nossos serviços e produtos: Selo NFS, OrqBots, ColectorQuali, Hiper Fome e ClínicaVende.",
   keywords: [
     "FMS Sistemas",
     "TOTVS Datasul",
@@ -50,6 +50,7 @@ export const metadata: Metadata = {
     "OrqBots",
     "ColectorQuali",
     "Hiper Fome",
+    "ClínicaVende",
     "Coletor de Dados Datasul",
     "Desenvolvimento de software",
   ],
@@ -61,7 +62,7 @@ export const metadata: Metadata = {
     siteName: COMPANY.name,
     title: "FMS Sistemas — Especialista em TOTVS Datasul e Inteligência Artificial",
     description:
-      "Mais de 17 anos de experiência em TOTVS Datasul e soluções em Inteligência Artificial. Conheça nossos produtos Selo NFS, OrqBots, ColectorQuali e Hiper Fome.",
+      "Mais de 17 anos de experiência em TOTVS Datasul e soluções em Inteligência Artificial. Conheça nossos produtos Selo NFS, OrqBots, ColectorQuali, Hiper Fome e ClínicaVende.",
     images: [
       {
         url: "/images/logo-fms-square.jpg",
@@ -75,7 +76,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "FMS Sistemas — Especialista em TOTVS Datasul e Inteligência Artificial",
     description:
-      "Mais de 17 anos de experiência em TOTVS Datasul e especialista em Inteligência Artificial. Produtos: Selo NFS, OrqBots, ColectorQuali e Hiper Fome.",
+      "Mais de 17 anos de experiência em TOTVS Datasul e especialista em Inteligência Artificial. Produtos: Selo NFS, OrqBots, ColectorQuali, Hiper Fome e ClínicaVende.",
     images: ["/images/logo-fms-square.jpg"],
   },
   robots: {

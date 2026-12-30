@@ -122,6 +122,25 @@ export const COMPANY = {
       ctaLabel: "Acessar Hiper Fome",
       accent: "cyan",
     },
+    {
+      id: "clinicavende",
+      name: "ClínicaVende",
+      badge: "IA para Clínicas • SaaS",
+      url: "https://clinicavende.fmssistemas.com.br",
+      external: true,
+      hostname: "clinicavende.fmssistemas.com.br",
+      subtitle: "Propostas com IA e recuperação de pacientes pelo WhatsApp",
+      description:
+        "Aumente o fechamento de avaliações em clínicas odontológicas, médicas e de estética sem trocar seu sistema atual. Dite o plano em 30 segundos, deixe a IA montar uma proposta interativa, acompanhe aberturas e recupere orçamentos pelo WhatsApp.",
+      highlights: [
+        "Propostas interativas geradas por IA com ditado por voz em 30 segundos",
+        "Rastreamento de aberturas e Copiloto de Objeções para a recepção",
+        "Follow-up no WhatsApp (D+2, D+5, D+15 e lembretes de retorno)",
+        "Avaliações no Google Maps + conformidade CRO/CFM e LGPD",
+      ],
+      ctaLabel: "Acessar ClínicaVende",
+      accent: "blue",
+    },
   ] satisfies ProductInfo[],
   clients: [
     {
@@ -187,6 +206,7 @@ export const COMPANY = {
     "OrqBots",
     "ColectorQuali",
     "Hiper Fome",
+    "ClínicaVende",
     "Desenvolvimento Sob Medida",
   ],
 } as const;
