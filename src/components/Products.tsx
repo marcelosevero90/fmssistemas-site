@@ -6,6 +6,7 @@ import {
   Check,
   FileText,
   Globe,
+  Megaphone,
   Smartphone,
   Stethoscope,
   UtensilsCrossed,
@@ -47,7 +48,9 @@ export function Products() {
                     ? UtensilsCrossed
                     : product.id === "clinicavende"
                       ? Stethoscope
-                      : Bot;
+                      : product.id === "impulsovendas"
+                        ? Megaphone
+                        : Bot;
 
             const iconWrapClass = isCyan
               ? "bg-fms-cyan/12 text-fms-cyan ring-1 ring-fms-cyan/25"

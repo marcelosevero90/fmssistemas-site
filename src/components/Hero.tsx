@@ -7,6 +7,7 @@ import {
   Database,
   FileText,
   Layers,
+  Megaphone,
   ShieldCheck,
   Smartphone,
   Sparkles,
@@ -100,10 +101,10 @@ export function Hero() {
                 Produtos Próprios
               </dt>
               <dd className="mt-1 font-display text-2xl font-extrabold text-fms-cyan">
-                5 produtos
+                6 produtos
               </dd>
               <p className="mt-0.5 text-xs text-slate-600">
-                Selo NFS, OrqBots, ColectorQuali, Hiper Fome e ClínicaVende
+                Selo NFS, OrqBots, ColectorQuali, Hiper Fome, ClínicaVende e ImpulsoVendas
               </p>
             </div>
           </dl>
@@ -232,6 +233,12 @@ export function Hero() {
                               )}
                               {product.id === "clinicavende" && (
                                 <Stethoscope
+                                  className="h-3.5 w-3.5 shrink-0 text-fms-cyan-bright"
+                                  aria-hidden="true"
+                                />
+                              )}
+                              {product.id === "impulsovendas" && (
+                                <Megaphone
                                   className="h-3.5 w-3.5 shrink-0 text-fms-cyan-bright"
                                   aria-hidden="true"
                                 />

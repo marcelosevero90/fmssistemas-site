@@ -141,6 +141,25 @@ export const COMPANY = {
       ctaLabel: "Acessar ClínicaVende",
       accent: "blue",
     },
+    {
+      id: "impulsovendas",
+      name: "ImpulsoVendas",
+      badge: "Prospecção B2B • Desktop",
+      url: "https://impulsovendas.fmssistemas.com.br",
+      external: true,
+      hostname: "impulsovendas.fmssistemas.com.br",
+      subtitle: "Prospecção B2B e disparo no WhatsApp e E-mail direto do PC",
+      description:
+        "Aplicativo Windows para prospectar empresas reais por cidade e segmento, cadastrar seus produtos e disparar mensagens personalizadas com imagem no WhatsApp (QR Code) e E-mail (SMTP) — 100% local e privado no seu computador.",
+      highlights: [
+        "Agente de prospecção B2B por cidade e segmento (CNPJ e sites)",
+        "Disparo automático no WhatsApp com proteção anti-ban e imagem",
+        "Envio de e-mail HTML em massa via SMTP com gerador 1080×1080",
+        "Banco local SQLite privado, follow-up e atualização em 1 clique",
+      ],
+      ctaLabel: "Acessar ImpulsoVendas",
+      accent: "navy",
+    },
   ] satisfies ProductInfo[],
   clients: [
     {
@@ -202,12 +221,15 @@ export const COMPANY = {
   subjects: [
     "TOTVS Datasul",
     "Inteligência Artificial",
+    "Criação de Sites Personalizados",
+    "Sistemas Personalizados para o Negócio",
+    "Suporte a Sistemas Sob Demanda",
     "Selo NFS",
     "OrqBots",
     "ColectorQuali",
     "Hiper Fome",
     "ClínicaVende",
-    "Desenvolvimento Sob Medida",
+    "ImpulsoVendas",
   ],
 } as const;
 

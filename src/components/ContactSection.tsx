@@ -81,9 +81,9 @@ export function ContactSection() {
             Vamos conversar sobre o próximo passo da sua operação.
           </h2>
           <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
-            Fale diretamente com a nossa equipe por WhatsApp ou e-mail. Respondemos com
-            agilidade para projetos TOTVS Datasul, soluções em IA ou dúvidas sobre nossos
-            produtos.
+            Fale diretamente com a nossa equipe por WhatsApp ou e-mail para projetos
+            TOTVS Datasul, soluções em IA, criação de sites e sistemas personalizados,
+            suporte sob demanda ou dúvidas sobre nossos produtos.
           </p>
         </div>
 

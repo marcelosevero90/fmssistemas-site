@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     template: "%s | FMS Sistemas",
   },
   description:
-    "Empresa de software com mais de 17 anos de experiência em TOTVS Datasul e especialista em Inteligência Artificial. Conheça nossos serviços e produtos: Selo NFS, OrqBots, ColectorQuali, Hiper Fome e ClínicaVende.",
+    "Empresa de software com mais de 17 anos de experiência em TOTVS Datasul e Inteligência Artificial. Sites e sistemas personalizados, suporte sob demanda e produtos: Selo NFS, OrqBots, ColectorQuali, Hiper Fome, ClínicaVende e ImpulsoVendas.",
   keywords: [
     "FMS Sistemas",
     "TOTVS Datasul",
@@ -46,11 +46,15 @@ export const metadata: Metadata = {
     "Inteligência Artificial",
     "Agentes de IA",
     "Automação ERP",
+    "Criação de Sites Personalizados",
+    "Sistemas Personalizados",
+    "Suporte a Sistemas Sob Demanda",
     "Selo NFS",
     "OrqBots",
     "ColectorQuali",
     "Hiper Fome",
     "ClínicaVende",
+    "ImpulsoVendas",
     "Coletor de Dados Datasul",
     "Desenvolvimento de software",
   ],
@@ -62,7 +66,7 @@ export const metadata: Metadata = {
     siteName: COMPANY.name,
     title: "FMS Sistemas — Especialista em TOTVS Datasul e Inteligência Artificial",
     description:
-      "Mais de 17 anos de experiência em TOTVS Datasul e soluções em Inteligência Artificial. Conheça nossos produtos Selo NFS, OrqBots, ColectorQuali, Hiper Fome e ClínicaVende.",
+      "Mais de 17 anos em TOTVS Datasul, IA, criação de sites e sistemas personalizados e suporte sob demanda. Produtos: Selo NFS, OrqBots, ColectorQuali, Hiper Fome, ClínicaVende e ImpulsoVendas.",
     images: [
       {
         url: "/images/logo-fms-square.jpg",
@@ -76,7 +80,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "FMS Sistemas — Especialista em TOTVS Datasul e Inteligência Artificial",
     description:
-      "Mais de 17 anos de experiência em TOTVS Datasul e especialista em Inteligência Artificial. Produtos: Selo NFS, OrqBots, ColectorQuali, Hiper Fome e ClínicaVende.",
+      "TOTVS Datasul, IA, sites e sistemas personalizados e suporte sob demanda. Produtos: Selo NFS, OrqBots, ColectorQuali, Hiper Fome, ClínicaVende e ImpulsoVendas.",
     images: ["/images/logo-fms-square.jpg"],
   },
   robots: {

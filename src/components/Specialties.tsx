@@ -4,8 +4,13 @@ import {
   Code2,
   Compass,
   Database,
+  Globe,
+  Headset,
+  Laptop,
+  MessageCircle,
   PlugZap,
 } from "lucide-react";
+import { COMPANY, buildWhatsAppUrl } from "@/lib/company";
 
 const primarySpecialties = [
   {
@@ -48,6 +53,30 @@ const primarySpecialties = [
 ];
 
 const capabilities = [
+  {
+    icon: Globe,
+    title: "Criação de Sites Personalizados",
+    description:
+      "Sites institucionais e landing pages modernos, rápidos, responsivos e otimizados para o Google e conversão no WhatsApp.",
+    whatsappMessage:
+      "Olá! Tenho interesse em Criação de Sites Personalizados pela FMS Sistemas.",
+  },
+  {
+    icon: Laptop,
+    title: "Sistemas Personalizados para o Negócio",
+    description:
+      "Desenvolvimento de sistemas web, desktop e mobile sob medida para a rotina real da sua empresa, sem engessar processos.",
+    whatsappMessage:
+      "Olá! Gostaria de conversar sobre a criação de um sistema personalizado para o meu negócio.",
+  },
+  {
+    icon: Headset,
+    title: "Suporte a Sistemas Sob Demanda",
+    description:
+      "Manutenção evolutiva, correções rápidas, novas funcionalidades e acompanhamento técnico direto com quem desenvolve.",
+    whatsappMessage:
+      "Olá! Preciso de suporte a sistemas sob demanda com a FMS Sistemas.",
+  },
   {
     icon: PlugZap,
     title: "Integrações Corporativas",
@@ -146,24 +175,50 @@ export function Specialties() {
           })}
         </div>
 
-        {/* Capacidades transversais */}
-        <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-3">
+        {/* Capacidades e serviços sob medida */}
+        <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
           {capabilities.map((cap) => {
             const Icon = cap.icon;
+            const waUrl = cap.whatsappMessage
+              ? buildWhatsAppUrl(COMPANY.whatsapps[0].phone, cap.whatsappMessage)
+              : null;
+
             return (
               <div
                 key={cap.title}
-                className="rounded-2xl border border-fms-border bg-fms-surface/70 p-6 transition-colors hover:border-fms-cyan/40 hover:bg-fms-surface"
+                className="flex flex-col justify-between rounded-2xl border border-fms-border bg-fms-surface/70 p-6 transition-colors hover:border-fms-cyan/40 hover:bg-fms-surface"
               >
-                <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white text-fms-blue shadow-xs ring-1 ring-fms-border">
-                  <Icon className="h-5 w-5" aria-hidden="true" />
-                </span>
-                <h3 className="mt-4 font-display text-lg font-bold text-fms-navy">
-                  {cap.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                  {cap.description}
-                </p>
+                <div>
+                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white text-fms-blue shadow-xs ring-1 ring-fms-border">
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                  <h3 className="mt-4 font-display text-lg font-bold text-fms-navy">
+                    {cap.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                    {cap.description}
+                  </p>
+                </div>
+
+                {waUrl && (
+                  <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-fms-border/80 pt-4">
+                    <a
+                      href={waUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-3.5 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-emerald-700"
+                    >
+                      <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Solicitar no WhatsApp</span>
+                    </a>
+                    <a
+                      href="#contato"
+                      className="inline-flex items-center rounded-xl border border-fms-border bg-white px-3 py-2 text-xs font-semibold text-fms-navy transition-colors hover:border-fms-cyan/50 hover:text-fms-blue"
+                    >
+                      Usar formulário
+                    </a>
+                  </div>
+                )}
               </div>
             );
           })}
