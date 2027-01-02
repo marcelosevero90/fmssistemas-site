@@ -175,6 +175,37 @@ export function Specialties() {
           })}
         </div>
 
+        {/* Integrações realizadas no TOTVS Datasul */}
+        <div className="mt-8 rounded-3xl border border-fms-border border-l-4 border-l-fms-blue bg-fms-surface p-6 shadow-xs sm:p-8">
+          <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-center">
+            <div className="max-w-xl">
+              <p className="text-xs font-bold uppercase tracking-wider text-fms-cyan">
+                Integrações em produção
+              </p>
+              <h3 className="mt-1 font-display text-xl font-extrabold text-fms-navy">
+                Integrações realizadas no TOTVS Datasul com diversos sistemas
+              </h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
+                Experiência comprovada conectando o ERP TOTVS Datasul a marketplaces,
+                CRMs, logística, e-commerce, compras, bancos e meios de pagamento.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2 lg:max-w-xl lg:justify-end">
+              {COMPANY.datasulIntegrations.map((platform) => (
+                <span
+                  key={platform}
+                  className="inline-flex items-center rounded-full border border-fms-blue/20 bg-white px-3.5 py-1.5 text-xs font-semibold text-fms-navy shadow-xs"
+                >
+                  {platform}
+                </span>
+              ))}
+              <span className="inline-flex items-center rounded-full border border-fms-cyan/40 bg-fms-cyan/12 px-3.5 py-1.5 text-xs font-semibold text-fms-blue">
+                + diversas outras integrações
+              </span>
+            </div>
+          </div>
+        </div>
+
         {/* Capacidades e serviços sob medida */}
         <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
           {capabilities.map((cap) => {

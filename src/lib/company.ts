@@ -32,10 +32,28 @@ export interface ClientInfo {
 
 export const COMPANY = {
   name: "FMS Sistemas",
+  legalName: "FMS CONSULTORIA E TECNOLOGIA LTDA",
+  cnpj: "44.851.230/0001-30",
+  foundedYear: 2022,
+  foundedCity: "Mondaí, SC",
+  headquarters: "Joinville, SC",
+  headquartersSince: 2026,
   tagline: "Especialista em TOTVS Datasul e Inteligência Artificial",
   domain: "https://fmssistemas.com.br",
   email: "contato@fmssistemas.com.br",
   experienceYears: "17+",
+  datasulIntegrations: [
+    "Olist",
+    "RD Station",
+    "Multi CTe (Multisoftware)",
+    "Varejo Online",
+    "Magento",
+    "Nimbi",
+    "Salesforce",
+    "EasyPallet",
+    "Bradesco",
+    "Cielo",
+  ],
   whatsapps: [
     {
       id: "wa-1",

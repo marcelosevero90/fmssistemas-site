@@ -26,6 +26,11 @@ export function Footer() {
               Especialista em TOTVS Datasul com mais de 17 anos de experiência e soluções
               em Inteligência Artificial para empresas que buscam eficiência e escala.
             </p>
+            <div className="mt-4 space-y-1 text-xs text-slate-400">
+              <p className="font-semibold text-slate-200">{COMPANY.legalName}</p>
+              <p className="font-mono">CNPJ: {COMPANY.cnpj}</p>
+              <p>Sediada em {COMPANY.headquarters}</p>
+            </div>
           </div>
 
           {/* Navegação */}
@@ -127,7 +132,9 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 pb-16 text-xs text-slate-400 sm:flex-row sm:items-center sm:pb-8 sm:pe-36">
-          <p>© {year} FMS Sistemas. Todos os direitos reservados.</p>
+          <p>
+            © {year} {COMPANY.name} • CNPJ {COMPANY.cnpj}. Todos os direitos reservados.
+          </p>
           <p>TOTVS Datasul • Inteligência Artificial • Engenharia de Software</p>
         </div>
       </div>

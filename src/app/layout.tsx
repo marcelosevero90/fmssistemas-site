@@ -93,11 +93,29 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: COMPANY.name,
+  legalName: COMPANY.legalName,
+  taxID: COMPANY.cnpj,
+  foundingDate: String(COMPANY.foundedYear),
+  foundingLocation: {
+    "@type": "Place",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Mondaí",
+      addressRegion: "SC",
+      addressCountry: "BR",
+    },
+  },
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Joinville",
+    addressRegion: "SC",
+    addressCountry: "BR",
+  },
   url: COMPANY.domain,
   logo: `${COMPANY.domain}/images/logo-fms-square.jpg`,
   email: COMPANY.email,
   description:
-    "Empresa de software especialista em TOTVS Datasul com mais de 17 anos de experiência e especialista em Inteligência Artificial.",
+    "Empresa de software especialista em TOTVS Datasul com profissionais com mais de 17 anos de experiência e especialista em Inteligência Artificial.",
   contactPoint: COMPANY.whatsapps.map((w) => ({
     "@type": "ContactPoint",
     telephone: `+${w.phone}`,

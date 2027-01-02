@@ -1,12 +1,13 @@
 import Image from "next/image";
-import { Award, Cpu, Layers3, Users } from "lucide-react";
+import { Award, Cpu, Layers3, MapPin, Users } from "lucide-react";
+import { COMPANY } from "@/lib/company";
 
 const pillars = [
   {
     icon: Award,
     title: "Experiência real em produção",
     description:
-      "Mais de 17 anos atuando diretamente em ambientes TOTVS Datasul, lidando com processos críticos de indústria, serviços e fiscal.",
+      "Profissionais com mais de 17 anos atuando diretamente em ambientes TOTVS Datasul, lidando com processos críticos de indústria, serviços e fiscal.",
   },
   {
     icon: Cpu,
@@ -18,7 +19,7 @@ const pillars = [
     icon: Layers3,
     title: "Produtos SaaS validados",
     description:
-      "Além de projetos sob medida, desenvolvemos e operamos plataformas próprias — Selo NFS e OrqBots — com padrão de qualidade de mercado.",
+      "Além de projetos sob medida, desenvolvemos e operamos 6 produtos próprios — Selo NFS, OrqBots, ColectorQuali, Hiper Fome, ClínicaVende e ImpulsoVendas.",
   },
   {
     icon: Users,
@@ -54,15 +55,15 @@ export function About() {
                   17+
                 </p>
                 <p className="text-xs font-medium text-slate-600">
-                  anos em Datasul
+                  anos de experiência
                 </p>
               </div>
               <div className="rounded-xl bg-fms-surface px-3 py-3">
                 <p className="font-display text-2xl font-extrabold text-fms-cyan">
-                  100%
+                  {COMPANY.foundedYear}
                 </p>
                 <p className="text-xs font-medium text-slate-600">
-                  foco em resultado
+                  fundação oficial
                 </p>
               </div>
             </div>
@@ -77,12 +78,33 @@ export function About() {
             Tradição técnica para sustentar o presente e visão de futuro com IA.
           </h2>
           <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
-            Nascida da experiência prática em engenharia de software e ERP, a FMS Sistemas
-            apoia empresas que precisam evoluir seus sistemas com segurança, velocidade e
-            previsibilidade — seja estendendo o TOTVS Datasul, criando novas plataformas
-            web ou colocando agentes de Inteligência Artificial para operar ao lado da
-            equipe.
+            A <strong className="font-semibold text-fms-navy">{COMPANY.legalName}</strong>,
+            conhecida comercialmente como{" "}
+            <strong className="font-semibold text-fms-navy">{COMPANY.name}</strong>, foi
+            fundada oficialmente em{" "}
+            <strong className="font-semibold text-fms-navy">{COMPANY.foundedYear}</strong>{" "}
+            em <strong className="font-semibold text-fms-navy">{COMPANY.foundedCity}</strong>,
+            reunindo profissionais com mais de{" "}
+            <strong className="font-semibold text-fms-navy">17 anos de experiência</strong>{" "}
+            prática em engenharia de software e no ecossistema TOTVS Datasul.
           </p>
+          <p className="mt-3 text-base leading-relaxed text-slate-600 sm:text-lg">
+            Desde <strong className="font-semibold text-fms-navy">{COMPANY.headquartersSince}</strong>,
+            a empresa está sediada em{" "}
+            <strong className="font-semibold text-fms-navy">{COMPANY.headquarters}</strong>{" "}
+            para expandir seus horizontes e atender clientes em todo o Brasil com
+            segurança, velocidade e proximidade — seja estendendo o ERP, criando sites e
+            sistemas personalizados ou aplicando Inteligência Artificial no dia a dia.
+          </p>
+
+          <div className="mt-4 inline-flex flex-wrap items-center gap-x-4 gap-y-1.5 rounded-xl border border-fms-border bg-white px-4 py-2.5 text-xs font-medium text-slate-700 shadow-xs">
+            <span className="inline-flex items-center gap-1.5">
+              <MapPin className="h-3.5 w-3.5 text-fms-cyan" aria-hidden="true" />
+              Fundada em {COMPANY.foundedCity} ({COMPANY.foundedYear}) • Sede em{" "}
+              {COMPANY.headquarters} (desde {COMPANY.headquartersSince})
+            </span>
+            <span className="font-mono text-fms-navy">CNPJ: {COMPANY.cnpj}</span>
+          </div>
 
           <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
             {pillars.map((pillar) => {
